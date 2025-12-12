@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anish — Resume</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #FFFACD;
+            margin: 0;
+            padding: 0;
+        }
+
+        .resume-container {
+            width: 80%;
+            max-width: 900px;
+            background: white;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+
+        .header {
+            text-align: center;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ff80ab;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            margin: 10px 0 5px;
+            color: #d81b60;
+        }
+
+        .title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #880e4f;
+        }
+
+        .section {
+            margin-top: 25px;
+        }
+
+        .section h2 {
+            color: #ad1457;
+            border-left: 5px solid #ec407a;
+            padding-left: 10px;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        .contact p {
+            margin: 5px 0;
+        }
+
+        .toggle-btn {
+            background: #d81b60;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        .toggle-btn:hover {
+            background: #ad1457;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="resume-container">
+
+        <!-- Header -->
+        <div class="header">
+
+
+           <iframe src="C:\Users\Admin\Downloads/mypic.pdf"
+
+        width="200"
+        height="200"
+        style="border: 3px solid #ff80ab; border-radius: 12px;">
+</iframe>
+
+            <h1>ANISH</h1>
+            <p class="title">Student — BCA</p>
+
+            <div class="contact">
+                <p>Email: anishkoteshwara@gmail.com</p>
+                <p>Phone: +91 8310463430</p>
+                <p>Location: Kundapura, Udupi</p>
+            </div>
+
+            <button class="toggle-btn" onclick="toggleSummary()">Show / Hide Summary</button>
+        </div>
+
+        <!-- Summary -->
+        <div id="summary" class="section">
+            <h2>Summary</h2>
+            <p>
+                Motivated and detail-oriented BCA student with strong foundations in computer
+                applications, programming, and database management. Skilled in logical thinking,
+                problem-solving, and eager to apply academic knowledge to real-world IT challenges.
+            </p>
+        </div>
+
+        <!-- Education -->
+        <div class="section">
+            <h2>Education</h2>
+            <p><strong>VSEM College</strong> — Pursuing BCA</p>
+
+            <p><strong>Government PU College, Koteshwara</strong> </p>
+            <p>Percentage: 81.83 (2022–2023)</p>
+
+            <p><strong>Karnataka Public School, Koteshwara — SSLC</strong> </p> 
+            <p>Percentage: 74.4 (2020–2021)</p>
+        </div>
+
+        <!-- Tech Skills -->
+        <div class="section">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>OS Concepts</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Data Structures</li>
+            </ul>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="section">
+            <h2>Soft Skills</h2>
+            <ul>
+                <li>Time Management</li>
+                <li>Team Management</li>
+                <li>Effective Communication</li>
+                <li>Problem Solving</li>
+                <li>Decision Making</li>
+                <li>Good Listener</li>
+            </ul>
+        </div>
+
+        <!-- Certificates -->
+        <div class="section">
+            <h2>Certificates</h2>
+            <ul>
+                <li>Magic Bus - Connect with Work Programme</li>
+                <li>Training Programme on Placement and Soft Skills</li>
+		<li>MARInE.ai-Creating and Developing your Enterprise(CADRE)</li>
+		
+            </ul>
+        </div>
+
+        <!-- Languages -->
+        <div class="section">
+            <h2>Languages</h2>
+            <ul>
+                <li>English</li>
+                <li>Kannada</li>
+                <li>Hindi</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleSummary() {
+            const summary = document.getElementById("summary");
+            summary.classList.toggle("hidden");
+        }
+    </script>
+
+</body>
+</html>
